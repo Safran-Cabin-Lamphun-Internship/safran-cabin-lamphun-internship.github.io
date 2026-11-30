@@ -781,6 +781,28 @@
       "skills_th": "การออกแบบขั้นตอนกระบวนการทำงาน, การใช้โปรแกรม Microsoft Excel ขั้นสูง และการวางแผนงาน",
       "responsibilities_en": "To study the End to End supply chain process flow and improve the process by implement digital solution or any compliance tool from Safran to reduce waste in the process.\t\t",
       "responsibilities_th": "การศึกษาและยกระดับกระบวนการห่วงโซ่อุปทานแบบครบวงจร ศึกษา วิเคราะห์ และออกแบบขั้นตอนกระบวนการทำงานในห่วงโซ่อุปทานตั้งแต่ต้นน้ำถึงปลายน้ำ พร้อมประยุกต์ใช้โซลูชันดิจิทัล และเครื่องมือการปฏิบัติตามมาตรฐาน Safran Compliance เพื่อลดความสูญเสีย และเพิ่มประสิทธิภาพในกระบวนการทำงาน"
+    },
+    {
+      "internship_id": "INT-2027-NEW",
+      "department": "Demand & Business Development",
+      "position": "Demand & Business Development Trainee",
+      "quantity": 1,
+      "major": "",
+      "education": "",
+      "period": "",
+      "skills": "",
+      "responsibilities": "",
+      "status": "Open",
+      "major_en": "— Modern Management and Information Technology\n— Data Science\n— Statistics\n— Business Administration",
+      "major_th": "— การจัดการสมัยใหม่และเทคโนโลยีสารสนเทศ\n— วิทยาการข้อมูล\n— สถิติ\n— บริหารธุรกิจ\n— วิศวกรรมวัสดุ",
+      "education_en": "Bachelor's Degree\n",
+      "education_th": "ปริญญาตรี",
+      "period_en": "April 2027-February 2028",
+      "period_th": "เมษายน 2570 – กุมภาพันธ์ 2571",
+      "skills_en": "- Data analytics & Visualization ; Data Cleaning, Validation, Summary, Trend Analysis\n- Forecasting techniques\n- AI & Digital Tools\n- Process Automation\n- Digital Mindset & Continuous Improvement\n- Analytical Thinking & Problem Sloving\n- Good English Communication Skills\n- Python Programming\n- Power BI\n- Business Analysis\n- Soft Skill ;  Communication skill",
+      "skills_th": "- การวิเคราะห์และนำเสนอข้อมูล ได้แก่ การทำความสะอาดข้อมูล การตรวจสอบความถูกต้อง การสรุปข้อมูล และการวิเคราะห์แนวโน้ม\n- เทคนิคการพยากรณ์ข้อมูล\n- ปัญญาประดิษฐ์ (AI) และเครื่องมือดิจิทัล\n- การปรับกระบวนการทำงานให้เป็นระบบอัตโนมัติ\n- แนวคิดด้านดิจิทัลและการปรับปรุงอย่างต่อเนื่อง\n- ทักษะการคิดวิเคราะห์และการแก้ไขปัญหา\n- ทักษะการสื่อสารภาษาอังกฤษที่ดี\n- การเขียนโปรแกรม Python\n- การใช้งาน Power BI\n- การวิเคราะห์ธุรกิจ\n- ทักษะด้านการสื่อสารและมนุษยสัมพันธ์",
+      "responsibilities_en": "- Collect, clean, and validate demand, forecast, and sales order data at part-number level.\n- Analyze demand trends and variations using statistical methods.\n- Support demand forecast preparation and monthly demand reviews.\n- Monitor forecast accuracy and demand stability; highlight key deviations.\n- Develop and maintain Power BI dashboards and demand reports.\n- Support automation of data preparation and routine reporting.\n- Coordinate with relevant teams to follow up on missing data and demand updates.",
+      "responsibilities_th": "- รวบรวม จัดการ และตรวจสอบความถูกต้องของข้อมูลความต้องการสินค้า ยอดคาดการณ์ และคำสั่งซื้อ แยกตามรหัสชิ้นส่วน (Part Number)\n- วิเคราะห์แนวโน้มและการเปลี่ยนแปลงของความต้องการสินค้าโดยใช้สถิติ\n- สนับสนุนการคาดการณ์ความต้องการสินค้าและการทบทวนข้อมูลประจำเดือน\n- ติดตามความแม่นยำของการคาดการณ์และความผันผวนของความต้องการสินค้า พร้อมระบุความผิดปกติที่สำคัญ\n- พัฒนาและดูแล Dashboard บน Power BI และจัดทำรายงานความต้องการสินค้า\n- สนับสนุนการสร้างระบบอัตโนมัติสำหรับการจัดเตรียมข้อมูลและจัดทำรายงานประจำ\n- ประสานงานกับทีมที่เกี่ยวข้องเพื่อติดตามข้อมูลที่ขาดหายและอัปเดตข้อมูลความต้องการสินค้า"
     }
   ]
 }
