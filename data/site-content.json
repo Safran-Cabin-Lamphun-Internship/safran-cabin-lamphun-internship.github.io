@@ -803,6 +803,28 @@
       "skills_th": "- การวิเคราะห์และนำเสนอข้อมูล ได้แก่ การทำความสะอาดข้อมูล การตรวจสอบความถูกต้อง การสรุปข้อมูล และการวิเคราะห์แนวโน้ม\n- เทคนิคการพยากรณ์ข้อมูล\n- ปัญญาประดิษฐ์ (AI) และเครื่องมือดิจิทัล\n- การปรับกระบวนการทำงานให้เป็นระบบอัตโนมัติ\n- แนวคิดด้านดิจิทัลและการปรับปรุงอย่างต่อเนื่อง\n- ทักษะการคิดวิเคราะห์และการแก้ไขปัญหา\n- ทักษะการสื่อสารภาษาอังกฤษที่ดี\n- การเขียนโปรแกรม Python\n- การใช้งาน Power BI\n- การวิเคราะห์ธุรกิจ\n- ทักษะด้านการสื่อสารและมนุษยสัมพันธ์",
       "responsibilities_en": "- Collect, clean, and validate demand, forecast, and sales order data at part-number level.\n- Analyze demand trends and variations using statistical methods.\n- Support demand forecast preparation and monthly demand reviews.\n- Monitor forecast accuracy and demand stability; highlight key deviations.\n- Develop and maintain Power BI dashboards and demand reports.\n- Support automation of data preparation and routine reporting.\n- Coordinate with relevant teams to follow up on missing data and demand updates.",
       "responsibilities_th": "- รวบรวม จัดการ และตรวจสอบความถูกต้องของข้อมูลความต้องการสินค้า ยอดคาดการณ์ และคำสั่งซื้อ แยกตามรหัสชิ้นส่วน (Part Number)\n- วิเคราะห์แนวโน้มและการเปลี่ยนแปลงของความต้องการสินค้าโดยใช้สถิติ\n- สนับสนุนการคาดการณ์ความต้องการสินค้าและการทบทวนข้อมูลประจำเดือน\n- ติดตามความแม่นยำของการคาดการณ์และความผันผวนของความต้องการสินค้า พร้อมระบุความผิดปกติที่สำคัญ\n- พัฒนาและดูแล Dashboard บน Power BI และจัดทำรายงานความต้องการสินค้า\n- สนับสนุนการสร้างระบบอัตโนมัติสำหรับการจัดเตรียมข้อมูลและจัดทำรายงานประจำ\n- ประสานงานกับทีมที่เกี่ยวข้องเพื่อติดตามข้อมูลที่ขาดหายและอัปเดตข้อมูลความต้องการสินค้า"
+    },
+    {
+      "internship_id": "INT-2027-NEW",
+      "department": "Sourcing",
+      "position": "Supplier Quality Assurance Trainee",
+      "quantity": 1,
+      "major": "",
+      "education": "",
+      "period": "",
+      "skills": "",
+      "responsibilities": "",
+      "status": "Open",
+      "major_en": "— Software Engineering\n— Modern Management and Information Technology \n— Information Technology\n— Computer Engineering ",
+      "major_th": "- สาขาวิชาวิศวกรรมซอฟต์แวร์\n- สาขาวิชาการจัดการสมัยใหม่และเทคโนโลยีสารสนเทศ\n- สาขาวิชาเทคโนโลยีสารสนเทศ\n- สาขาวิชาวิศวกรรมคอมพิวเตอร์",
+      "education_en": "Bachelor's Degree \n",
+      "education_th": "ปริญญาตรี",
+      "period_en": "Year-round",
+      "period_th": "ตลอดทั้งปี",
+      "skills_en": "- Power BI, Power automate, Script.\n- Close relation with Co-pilot.",
+      "skills_th": "- มีทักษะการใช้งาน Power BI, Power Automate และการเขียน Script\n- มีความคุ้นเคยและสามารถใช้งาน Microsoft Copilot ร่วมกับการทำงานได้",
+      "responsibilities_en": "- Improving LP3S09 SQA Quarantine list, Priority, action tracker, dashboard.\n- Improving Develop LP3SU1 SQA Quarantine list, Priority, action tracker, dashboard.\n- Develop FAI Report pending list, Priority, action tracker, dashboard.\n- Link to data QRQC Level 2 data auto.\n- Escalation level 2 to Level 3 and sending email (Require power automate).\n- Automate daily auto email to feedback and follow up supplier quality. (Require power automate).\n- Automate weekly follow up supplier on LP3SU1 inventory. (Require power automate).",
+      "responsibilities_th": "- ปรับปรุงรายการ SQA Quarantine ของ LP3S09 การจัดลำดับความสำคัญ ระบบติดตามการดำเนินงาน และ Dashboard\n- พัฒนาและปรับปรุงรายการ SQA Quarantine ของ LP3SU1 การจัดลำดับความสำคัญ ระบบติดตามการดำเนินงาน และ Dashboard\n- พัฒนาระบบติดตามรายงาน FAI ที่ค้างดำเนินการ การจัดลำดับความสำคัญ ระบบติดตามการดำเนินงาน และ Dashboard\n- เชื่อมโยงข้อมูล QRQC Level 2 แบบอัตโนมัติ\n- พัฒนาระบบส่งต่อปัญหาจาก Level 2 ไปยัง Level 3 พร้อมส่งอีเมลแจ้งเตือนผ่าน Power Automate\n- พัฒนาระบบส่งอีเมลอัตโนมัติรายวัน เพื่อแจ้งผลและติดตามปัญหาด้านคุณภาพกับ Supplier ผ่าน Power Automate\n- พัฒนาระบบติดตามสินค้าคงคลัง LP3SU1 กับ Supplier แบบอัตโนมัติรายสัปดาห์ผ่าน Power Automate"
     }
   ]
 }
